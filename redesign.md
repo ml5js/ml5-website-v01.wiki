@@ -4,6 +4,7 @@
 * Mimi
 * Dan
 * Yining
+* Nikita
 
 ## Issues
 * learning materials
