@@ -3,6 +3,7 @@
 ## Put your name here if you would like to join the Friday discussion
 * Mimi
 * Dan
+* Yining
 
 ## Issues
 * learning materials
