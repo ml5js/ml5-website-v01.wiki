@@ -5,6 +5,7 @@
 * Dan
 * Yining
 * Nikita
+* Ellen
 
 ## Issues
 * learning materials
